@@ -14,6 +14,7 @@
 - `skills/mean-reversion-engineer/SKILL.md`
 - `skills/strategy-optimizer/SKILL.md`
 - `skills/position-optimizer/SKILL.md`
+- `skills/crowd-attention-check/SKILL.md` (with `attention_check.py` and its tests)
 
 ## Prompts
 
