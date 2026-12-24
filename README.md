@@ -123,6 +123,7 @@ Each skill is a focused, agent-readable `SKILL.md` that turns your AI client int
 | **[Mean Reversion Engineer](skills/mean-reversion-engineer/SKILL.md)** | Engineered mean-reversion systems for crypto. Volatility-aware, regime-filtered. |
 | **[Strategy Optimizer](skills/strategy-optimizer/SKILL.md)** | Searches Trader Dev for existing strategies. Forks. Improves. Compares against baseline. |
 | **[Position Optimizer](skills/position-optimizer/SKILL.md)** | Tests leverage, fractional Kelly, vol-targeting, drawdown throttling, bounded recovery. Keeps entries frozen. |
+| **[Crowd Attention Check](skills/crowd-attention-check/SKILL.md)** | After a backtest, shows which recent trades opened on days with unusual crowd attention (AssetFeed mention counts, needs an API key). Review only, nothing goes into Pine Script. |
 
 Plus copy-paste workflow prompts in [`prompts/`](prompts/) and [`examples/`](examples/).
 
